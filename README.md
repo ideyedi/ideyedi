@@ -61,13 +61,6 @@ Master's degree in Artificial Intelligence Systems from Hanyang University.
     </td>
   </tr>
   <tr>
-    <th align="left">ML</th>
-    <td>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter">
-    </td>
-  </tr>
-  <tr>
     <th align="left">AI Tools</th>
     <td>
       <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&amp;logo=claudecode&amp;logoColor=white" alt="Claude Code">
