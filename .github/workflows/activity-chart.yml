@@ -1,0 +1,53 @@
+name: Activity chart
+
+on:
+  schedule:
+    - cron: "17 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity-chart
+
+env:
+  CHART_BRANCH: activity-chart
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          gh api graphql -f login="$LOGIN" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+            }' > "$RUNNER_TEMP/calendar.json"
+          python3 .github/scripts/activity_chart.py "$RUNNER_TEMP/calendar.json" "$RUNNER_TEMP/chart"
+
+      - name: Publish chart
+        run: |
+          git switch --orphan "$CHART_BRANCH"
+          cp "$RUNNER_TEMP"/chart/*.svg .
+          git add -- *.svg
+          if git fetch --depth 1 origin "$CHART_BRANCH" && git diff --cached --quiet FETCH_HEAD; then
+            echo "Chart is unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update activity chart"
+          git push --force origin "$CHART_BRANCH"
