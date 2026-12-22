@@ -1,21 +1,12 @@
-SRE / DevOps engineer at Danbi Education, working with AWS and Kubernetes.
-Master's degree in Artificial Intelligence Systems, Hanyang University.
-
-## Projects
-
-* **[dkctl](https://github.com/ideyedi/dkctl)** | Go<br>
-  One binary for operating EKS clusters: kubectl, a k9s fork, and read-only and read-write contexts tied to separate AWS profiles.
-* **[iterm-mcp-tool](https://github.com/ideyedi/iterm-mcp-tool)** | Python<br>
-  An MCP server that lets agents work in iTerm2 sessions, with a person approving any command that changes state.
-* **[maple-dock](https://github.com/ideyedi/maple-dock)** | Swift<br>
-  A Mac and Windows app for viewing MapleStory characters.
+SRE / DevOps engineer at Danbi Education, working with AWS and Kubernetes.<br>
+Master's degree in Artificial Intelligence Systems from Hanyang University.
 
 ## Experience
 
-* **Danbi Education** | AWS SRE & DevOps Engineer (Current)
+* **Danbi Education** | SRE / DevOps Engineer (current)
 * **Aimmo** | Software Engineer
 * **WeMakePrice** | SRE Platform Developer
-* **Ubiquoss** | L2/L3 Embedded Software Developer
+* **Ubiquoss** | Embedded Software Developer (L2/L3 networking)
 
 ## Tech Stack
 
