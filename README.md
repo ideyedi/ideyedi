@@ -23,77 +23,64 @@ Master's degree in Artificial Intelligence Systems, Hanyang University.
   <tr>
     <th align="left">Language</th>
     <td>
-      <img src="./logos/python.svg" alt="Python" title="Python" height="32" hspace="4">
-      <img src="./logos/java.svg" alt="Java" title="Java" height="32" hspace="4">
-      <img src="./logos/go.svg" alt="Go" title="Go" height="32" hspace="4">
-      <br><sub>Python · Java · Go</sub>
+      <img src="https://img.shields.io/badge/Python-4B535D?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Java-4B535D?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/Go-4B535D?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go">
     </td>
   </tr>
   <tr>
     <th align="left">Backend</th>
     <td>
-      <img src="./logos/spring.svg" alt="Spring Boot" title="Spring Boot" height="32" hspace="4">
-      <img src="./logos/fastapi.svg" alt="FastAPI" title="FastAPI" height="32" hspace="4">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./logos/flask-dark.svg"><img src="./logos/flask.svg" alt="Flask" title="Flask" height="32" hspace="4"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./logos/django-dark.svg"><img src="./logos/django.svg" alt="Django" title="Django" height="32" hspace="4"></picture>
-      <img src="./logos/gin.svg" alt="Gin" title="Gin" height="32" hspace="4">
-      <br><sub>Spring Boot · FastAPI · Flask · Django · Gin</sub>
+      <img src="https://img.shields.io/badge/Spring%20Boot-4B535D?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
+      <img src="https://img.shields.io/badge/FastAPI-4B535D?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Django-4B535D?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django">
     </td>
   </tr>
   <tr>
     <th align="left">Cloud / IaC</th>
     <td>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./logos/aws-dark.svg"><img src="./logos/aws.svg" alt="AWS" title="AWS" height="32" hspace="4"></picture>
-      <img src="./logos/azure.svg" alt="Azure" title="Azure" height="32" hspace="4">
-      <img src="./logos/terraform.svg" alt="Terraform" title="Terraform" height="32" hspace="4">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./logos/ansible-dark.svg"><img src="./logos/ansible.svg" alt="Ansible" title="Ansible" height="32" hspace="4"></picture>
-      <img src="./logos/saltstack.svg" alt="SaltStack" title="SaltStack" height="32" hspace="4">
-      <br><sub>AWS · Azure · Terraform · Ansible · SaltStack</sub>
+      <img src="https://img.shields.io/badge/AWS-4B535D?style=flat-square" alt="AWS">
+      <img src="https://img.shields.io/badge/Terraform-4B535D?style=flat-square&amp;logo=terraform&amp;logoColor=white" alt="Terraform">
+      <img src="https://img.shields.io/badge/Ansible-4B535D?style=flat-square&amp;logo=ansible&amp;logoColor=white" alt="Ansible">
     </td>
   </tr>
   <tr>
     <th align="left">Kubernetes</th>
     <td>
-      <img src="./logos/kubernetes.svg" alt="Kubernetes" title="Kubernetes" height="32" hspace="4">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./logos/helm-dark.svg"><img src="./logos/helm.svg" alt="Helm" title="Helm" height="32" hspace="4"></picture>
-      <img src="./logos/argocd.svg" alt="Argo CD" title="Argo CD" height="32" hspace="4">
-      <img src="./logos/karpenter.svg" alt="Karpenter" title="Karpenter" height="32" hspace="4">
-      <img src="./logos/keda.png" alt="KEDA" title="KEDA" height="32" hspace="4">
-      <br><sub>Kubernetes · Helm · Argo CD · Karpenter · KEDA</sub>
+      <img src="https://img.shields.io/badge/Kubernetes-4B535D?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes">
+      <img src="https://img.shields.io/badge/Helm-4B535D?style=flat-square&amp;logo=helm&amp;logoColor=white" alt="Helm">
+      <img src="https://img.shields.io/badge/Argo%20CD-4B535D?style=flat-square&amp;logo=argo&amp;logoColor=white" alt="Argo CD">
+      <img src="https://img.shields.io/badge/Karpenter-4B535D?style=flat-square" alt="Karpenter">
+      <img src="https://img.shields.io/badge/KEDA-4B535D?style=flat-square" alt="KEDA">
     </td>
   </tr>
   <tr>
     <th align="left">Pipeline</th>
     <td>
-      <img src="./logos/jenkins.svg" alt="Jenkins" title="Jenkins" height="32" hspace="4">
-      <img src="./logos/airflow.svg" alt="Airflow" title="Airflow" height="32" hspace="4">
-      <br><sub>Jenkins · Airflow</sub>
+      <img src="https://img.shields.io/badge/Jenkins-4B535D?style=flat-square&amp;logo=jenkins&amp;logoColor=white" alt="Jenkins">
+      <img src="https://img.shields.io/badge/Airflow-4B535D?style=flat-square&amp;logo=apacheairflow&amp;logoColor=white" alt="Airflow">
     </td>
   </tr>
   <tr>
     <th align="left">Observability</th>
     <td>
-      <img src="./logos/prometheus.svg" alt="Prometheus" title="Prometheus" height="32" hspace="4">
-      <img src="./logos/grafana.svg" alt="Grafana" title="Grafana" height="32" hspace="4">
-      <img src="./logos/pinpoint.png" alt="Pinpoint" title="Pinpoint" height="32" hspace="4">
-      <br><sub>Prometheus · Grafana · Pinpoint</sub>
+      <img src="https://img.shields.io/badge/Prometheus-4B535D?style=flat-square&amp;logo=prometheus&amp;logoColor=white" alt="Prometheus">
+      <img src="https://img.shields.io/badge/Grafana-4B535D?style=flat-square&amp;logo=grafana&amp;logoColor=white" alt="Grafana">
+      <img src="https://img.shields.io/badge/Pinpoint-4B535D?style=flat-square" alt="Pinpoint">
     </td>
   </tr>
   <tr>
     <th align="left">ML</th>
     <td>
-      <img src="./logos/pytorch.svg" alt="PyTorch" title="PyTorch" height="32" hspace="4">
-      <img src="./logos/tensorflow.svg" alt="TensorFlow" title="TensorFlow" height="32" hspace="4">
-      <img src="./logos/jupyter.svg" alt="Jupyter" title="Jupyter" height="32" hspace="4">
-      <br><sub>PyTorch · TensorFlow · Jupyter</sub>
+      <img src="https://img.shields.io/badge/PyTorch-4B535D?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+      <img src="https://img.shields.io/badge/Jupyter-4B535D?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter">
     </td>
   </tr>
   <tr>
     <th align="left">AI Tools</th>
     <td>
-      <img src="./logos/claude.svg" alt="Claude Code" title="Claude Code" height="32" hspace="4">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./logos/mcp-dark.svg"><img src="./logos/mcp.svg" alt="MCP" title="MCP" height="32" hspace="4"></picture>
-      <br><sub>Claude Code · MCP</sub>
+      <img src="https://img.shields.io/badge/Claude%20Code-4B535D?style=flat-square&amp;logo=claudecode&amp;logoColor=white" alt="Claude Code">
+      <img src="https://img.shields.io/badge/MCP-4B535D?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP">
     </td>
   </tr>
 </table>
