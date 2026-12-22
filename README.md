@@ -75,3 +75,10 @@ Master's degree in Artificial Intelligence Systems from Hanyang University.
     </td>
   </tr>
 </table>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ideyedi/ideyedi/activity-chart/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/ideyedi/ideyedi/activity-chart/activity-light.svg" width="560" alt="GitHub contributions per month over the last 12 months">
+</picture>
