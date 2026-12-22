@@ -5,7 +5,7 @@ Master's degree in Artificial Intelligence Systems from Hanyang University.
 
 * **Danbi Education** | SRE / DevOps Engineer (current)
 * **Aimmo** | Software Engineer
-* **WeMakePrice** | SRE Platform Developer
+* **WeMakePrice** | SRE Platform Engineer
 * **Ubiquoss** | Embedded Software Developer (L2/L3 networking)
 
 ## Tech Stack
