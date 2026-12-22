@@ -1,67 +1,77 @@
-<!--
-**ideyedi/ideyedi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SRE / DevOps engineer at Danbi Education, working with AWS and Kubernetes.<br>
+Master's degree in Artificial Intelligence Systems from Hanyang University.
 
-Here are some ideas to get you started:
+## Experience
 
-### Hi there 👋
-- I’m working on WeMakePrice
-- currently studying Machine Learning
-- Recommended system, unsupervised-learning
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-I am an **SRE & DevOps Engineer**, where I orchestrate scalable and resilient cloud infrastructures. 
-I hold a **Master’s degree in Artificial Intelligence Systems** from **Hanyang University**, which fuels my analytical approach to system reliability. 
-My professional journey spans across diverse domains: from developing **L2/L3 embedded software** at **Ubiquoss** to building **SRE platforms** at **WeMakePrice**, and most recently, managing infrastructure at **Aimmo**. 
-<!-- Currently, I specialize in **Kubernetes**, **Terraform**, and **PostgreSQL** optimization. -->
-
-## 💼 Experience
-* **Danbi Education** | AWS SRE & DevOps Engineer (Current)
+* **Danbi Education** | SRE / DevOps Engineer (current)
 * **Aimmo** | Software Engineer
 * **WeMakePrice** | SRE Platform Developer
-* **Ubiquoss** | L2/L3 Embedded Software Developer
+* **Ubiquoss** | Embedded Software Developer (L2/L3 networking)
 
-## 🛠 Tech Stack
-- Familiar with Java and Python
-- Experiences in back-end framework SpringBoot, FastAPI and Flask  
-- Experiences with public cloud that are Azure  
-- Experiences in machine learning framework Pytorch and Tensorflow  
-- Experiences in provisioning frameworks which are SaltStack, Ansible  
+## Tech Stack
 
-## 🎓 Languages & Tools  
-![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=flat-square&logo=amazon-aws&logoColor=white) 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white) 
-![Terraform](https://img.shields.io/badge/Terraform-%235835CC.svg?style=flat-square&logo=terraform&logoColor=white)
-
-<p align="left">
-
-<!-- Language -->
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://github.com/ideyedi/ideyedi/blob/main/logos/python.png" alt="python" width="40" height="40"/> </a>
-<a href="https://docs.oracle.com/en/java/javase/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/java/java-icon.svg" alt="c" width="40" height="40"/> </a>
-
-<!-- Framework -->
-<a href="https://fastapi.tiangolo.com/ko/" target="_blank" rel="noreferrer"> <img src="https://github.com/ideyedi/ideyedi/blob/main/logos/fastapi-icon.svg" alt="fastapi" width="40" height="40"/> </a>
-<a href="https://github.com/gin-gonic/gin" target="_blank" rel="noreferrer"> <img src="https://github.com/ideyedi/ideyedi/blob/main/logos/go-gin-icon.png" alt="gin" width="30" height="40"/> </a>
-<a href="https://www.djangoproject.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/djangoproject/djangoproject-icon.svg" alt="django" width="40" height="40"/> </a>  
-
-<!-- Tools -->
-<a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://github.com/ideyedi/ideyedi/blob/main/logos/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a>
-<a href="https://www.ansible.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="ansible" width="40" height="40"/> </a>
-<a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a>
-<a href="https://github.com/pinpoint-apm/pinpoint" target="_blank" rel="noreferrer"> <img src="https://github.com/ideyedi/ideyedi/blob/main/logos/pinpoint-icon.png" alt="pinpoint" width="40" height="40"/> </a>  
-
-<!-- AI -->
-<a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>
-<a href="https://pytorch.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a>
-<a href="https://jupyter.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jupyter/jupyter-ar21.svg" alt="jupyter" width="80" height="40"/> </a>  
-
-</p>
-
-----
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ideyedi)](https://github.com/anuraghazra/github-readme-stats)
+<table>
+  <tr>
+    <th align="left">Language</th>
+    <td>
+      <img src="https://img.shields.io/badge/Python-4B535D?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Java-4B535D?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/Go-4B535D?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Backend</th>
+    <td>
+      <img src="https://img.shields.io/badge/Spring%20Boot-4B535D?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
+      <img src="https://img.shields.io/badge/FastAPI-4B535D?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Django-4B535D?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Cloud / IaC</th>
+    <td>
+      <img src="https://img.shields.io/badge/AWS-4B535D?style=flat-square" alt="AWS">
+      <img src="https://img.shields.io/badge/Terraform-4B535D?style=flat-square&amp;logo=terraform&amp;logoColor=white" alt="Terraform">
+      <img src="https://img.shields.io/badge/Ansible-4B535D?style=flat-square&amp;logo=ansible&amp;logoColor=white" alt="Ansible">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Kubernetes</th>
+    <td>
+      <img src="https://img.shields.io/badge/Kubernetes-4B535D?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes">
+      <img src="https://img.shields.io/badge/Helm-4B535D?style=flat-square&amp;logo=helm&amp;logoColor=white" alt="Helm">
+      <img src="https://img.shields.io/badge/Argo%20CD-4B535D?style=flat-square&amp;logo=argo&amp;logoColor=white" alt="Argo CD">
+      <img src="https://img.shields.io/badge/Karpenter-4B535D?style=flat-square" alt="Karpenter">
+      <img src="https://img.shields.io/badge/KEDA-4B535D?style=flat-square" alt="KEDA">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Pipeline</th>
+    <td>
+      <img src="https://img.shields.io/badge/Jenkins-4B535D?style=flat-square&amp;logo=jenkins&amp;logoColor=white" alt="Jenkins">
+      <img src="https://img.shields.io/badge/Airflow-4B535D?style=flat-square&amp;logo=apacheairflow&amp;logoColor=white" alt="Airflow">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Observability</th>
+    <td>
+      <img src="https://img.shields.io/badge/Prometheus-4B535D?style=flat-square&amp;logo=prometheus&amp;logoColor=white" alt="Prometheus">
+      <img src="https://img.shields.io/badge/Grafana-4B535D?style=flat-square&amp;logo=grafana&amp;logoColor=white" alt="Grafana">
+      <img src="https://img.shields.io/badge/Pinpoint-4B535D?style=flat-square" alt="Pinpoint">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">ML</th>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-4B535D?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+      <img src="https://img.shields.io/badge/Jupyter-4B535D?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">AI Tools</th>
+    <td>
+      <img src="https://img.shields.io/badge/Claude%20Code-4B535D?style=flat-square&amp;logo=claudecode&amp;logoColor=white" alt="Claude Code">
+      <img src="https://img.shields.io/badge/MCP-4B535D?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP">
+    </td>
+  </tr>
+</table>
