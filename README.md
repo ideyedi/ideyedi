@@ -12,6 +12,21 @@ Master's degree in Artificial Intelligence Systems from Hanyang University.
 * **[maple-dock](https://github.com/ideyedi/maple-dock)** | Swift · .NET<br>
   Local-only Mac and Windows desktop app for MapleStory character stats, growth history, and the official web auction via the NEXON Open API.
 
+## Archives
+
+Sanitized public archives organized by era and role.
+
+* **[dbe-archive](https://github.com/ideyedi/dbe-archive)** | Go · React · active<br>
+  Personal side projects and Kubernetes operational tools (`dbe-sheet`, `dkctl`, `dkctl-k9s`) built while at Danbi Education.
+* **[aimmo-archive](https://github.com/ideyedi/aimmo-archive)** | Python · Java · Terraform · archived<br>
+  Sanitized legacy backends, cloud infrastructure (Terraform/Ansible), and AI tooling from Aimmo.
+* **[wmp-archive](https://github.com/ideyedi/wmp-archive)** | SaltStack · Ansible · Java · Python · archived<br>
+  Sanitized provisioning templates, CI/CD configs, and backend services from WeMakePrice.
+* **[ubq-archive](https://github.com/ideyedi/ubq-archive)** | Python · archived<br>
+  Sanitized L2/L3 switch automation scripts, SVN templating tool, and documentation index from Ubiquoss.
+* **[hy-ms-archive](https://github.com/ideyedi/hy-ms-archive)** | Jupyter Notebook · Python · archived<br>
+  Graduate school research, AI coursework, assignments, and reading list from Hanyang University.
+
 ## Experience
 
 * **Danbi Education** | SRE / DevOps Engineer (current)
