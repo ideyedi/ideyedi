@@ -1,7 +1,7 @@
 SRE / DevOps engineer focused on AWS, Kubernetes (EKS), and infrastructure automation at Danbi Education.<br>
 My background spans embedded L2/L3 networking, SRE platform engineering, and backend development, which shapes how I think about reliability across the stack.<br>
 Lately, I spend time on observability, operational tooling, and building practical workflows with AI agents (MCP).<br>
-Master's degree in Artificial Intelligence Systems from Hanyang University.
+Master's degree in Artificial Intelligence Systems.
 
 ## Projects
 
