@@ -5,10 +5,6 @@ Master's degree in Artificial Intelligence Systems from Hanyang University.
 
 ## Projects
 
-* **[dkctl](https://github.com/ideyedi/dkctl)** | Go<br>
-  Single-binary CLI for operating EKS clusters with embedded kubectl, a k9s fork, separate read-only/read-write AWS profiles, and synced cluster config.
-* **[iterm-mcp-tool](https://github.com/ideyedi/iterm-mcp-tool)** | Python<br>
-  MCP server for controlling iTerm2 sessions safely, with shell-integration exit tracking, output redaction, and human approval for state-changing commands.
 * **[maple-dock](https://github.com/ideyedi/maple-dock)** | Swift · .NET<br>
   Local-only Mac and Windows desktop app for MapleStory character stats, growth history, and the official web auction via the NEXON Open API.
 
